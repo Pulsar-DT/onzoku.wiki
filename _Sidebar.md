@@ -19,3 +19,4 @@
 - [Onzoku Releases](https://github.com/Pulsar-DT/onzoku/releases)
 - [Kikite Client](https://github.com/Pulsar-DT/kikite)
 - [Kikite Wiki](https://github.com/Pulsar-DT/kikite/wiki)
+- [Kikite Integrations](https://github.com/Pulsar-DT/kikite-integrations)
