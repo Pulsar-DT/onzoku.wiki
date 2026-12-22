@@ -10,6 +10,7 @@
 - **[API & OpenSubsonic](API-and-OpenSubsonic)**
 - **[API Contracts](API-Contracts)**
 - **[Troubleshooting & FAQ](Troubleshooting-and-FAQ)**
+- **[简体中文文档](https://github.com/Pulsar-DT/onzoku/blob/main/docs/zh-CN/README.md)**
 
 ---
 

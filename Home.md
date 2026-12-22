@@ -1,5 +1,7 @@
 # Onzoku Wiki
 
+> **简体中文文档：** [文档目录 (`docs/zh-CN`)](https://github.com/Pulsar-DT/onzoku/blob/main/docs/zh-CN/README.md) · [中文 README (`README.zh-CN.md`)](https://github.com/Pulsar-DT/onzoku/blob/main/README.zh-CN.md)
+
 **Onzoku** is a fast, self-hosted **OpenSubsonic 1.16.1** music server written in Go — built as the companion backend for **[Kikite](https://github.com/Pulsar-DT/kikite)** (with Kikite Web `v0.0.93` bundled out of the box), featuring HLS adaptive streaming, server-side ReplayGain transcoding, shared/guest/federated Listen-Along sessions, TV QR device pairing, server-side Discord Gateway Rich Presence, signed outbound webhooks, M3U auto-sync & `.cue`/`.m4b` chapters, ListenBrainz/MusicBrainz artist top songs, a multi-worker Sonic Analyzer, smart playlists, synced lyrics & prefetch, direct tag editing, and a Picard-style AcoustID + MusicBrainz tagger.
 
 ---
