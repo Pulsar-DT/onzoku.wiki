@@ -1,6 +1,6 @@
 # Onzoku Domain Contracts
 
-Authoritative invariants for subsystems whose behavior must stay consistent across changes. Conformance scripts live in [`docs/conformance/`](https://github.com/Pulsar-DT/onzoku/tree/main/docs/conformance).
+Authoritative invariants for subsystems whose behavior must stay consistent across changes. Conformance scripts live in [`docs/conformance/`](conformance/).
 
 ---
 
